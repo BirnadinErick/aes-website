@@ -18,7 +18,7 @@ const Header: React.FC = () => {
             href: '/portfolio',
         },
         {
-            label: 'Members',
+            label: 'Board Members',
             href: '/team',
         },
         {
