@@ -1,4 +1,4 @@
-import HeadphonesIcon from '../assets/icons/headphones.svg?raw';
+import JoinIcon from '../assets/icons/join.svg?raw';
 
 const ContactUs = ({ className }: { className?: string }) => {
     return (
@@ -11,11 +11,11 @@ const ContactUs = ({ className }: { className?: string }) => {
             }}
         >
             <div
-                dangerouslySetInnerHTML={{ __html: HeadphonesIcon }}
+                dangerouslySetInnerHTML={{ __html: JoinIcon }}
                 className="w-4 h-4"
             />
             <span className="font-Inter text-sm font-medium leading-none tracking-[-0.28px]">
-                Contact Us
+                Join Us
             </span>
         </a>
     );
