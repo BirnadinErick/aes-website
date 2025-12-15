@@ -3,6 +3,8 @@ import Footer from '../components/layout/Footer';
 import Header from '../components/layout/Header';
 import '../styles/fonts.css';
 
+import Analytics from '@vercel/analytics/astro'
+
 interface Props {
     title: string;
 }
@@ -41,6 +43,7 @@ const ogImageUrl = '/thumbnail.jpg';
         <div class="overflow-hidden flex flex-col min-h-screen">
             <Header client:load />
             <main class="flex flex-col flex-1"><slot /></main>
+            <Analytics />
             <Footer />
         </div>
     </body>
