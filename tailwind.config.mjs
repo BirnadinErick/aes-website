@@ -5,10 +5,11 @@ export default {
         extend: {
             colors: {
                 appAccent: {
-                    300: '#5073EF',
-                    DEFAULT: '#324EE0',
+                    300: '#1A4273',
+                    DEFAULT: '#1A4273',
                 },
-                appAccent2: '#2FA470',
+                appAccent2: '#009FE3',
+                campusGrau: '#313131',
                 appBody: '#ffffff',
                 appText: {
                     DEFAULT: '#0F1223',

@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
                 <div className="flex flex-col items-center">
                     <div className="flex items-center gap-1.5 mb-4 lg:mb-6">
                         <span className="text-appGray-300 font-Helvetica text-sm font-semibold leading-none tracking-[-0.28px] lg:text-appGray-100 lg:text-base lg:leading-none lg:tracking-[-0.41px] lg:font-normal">
-                            Built with 🥨 and 🍺 in Deggendorf, Deutschland.
+                                Built with 🥨 and 🍺 in Deggendorf, Deutschland.
                         </span>
                     </div>
                     <div
