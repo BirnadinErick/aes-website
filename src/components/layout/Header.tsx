@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import XIcon from '../../assets/icons/x.svg?raw';
 import MenuIcon from '../../assets/icons/menu.svg?raw';
 import ContactUs from '../ContactUs';
-import Logo from '../../assets/icons/logo.svg?raw';
+import Logo from '../../assets/icons/aes-logo.svg?raw';
 
 const Header: React.FC = () => {
     const [pathname, setPathname] = useState('');
